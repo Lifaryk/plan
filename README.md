@@ -1,5 +1,5 @@
-# lifaryk.eu.cc
-Source code for my personal website and portfolio.
+# https://lifaryk.github.io/plan/
+Source code for my plan for a holidays.
 
-<img width="1865" height="981" alt="image" src="https://github.com/user-attachments/assets/f6645139-1303-4fd2-a8f2-5a95072695fc" />
-<img width="1867" height="976" alt="image" src="https://github.com/user-attachments/assets/e37d8580-5400-43fd-ad39-d140572a47e4" />
+<img width="1861" height="969" alt="image" src="https://github.com/user-attachments/assets/bee4475a-c74d-42b6-8e30-14a3b85c211a" />
+<img width="1855" height="966" alt="image" src="https://github.com/user-attachments/assets/26ab5b67-02a8-473c-b68b-d5b88aa79035" />
