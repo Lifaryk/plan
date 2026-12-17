@@ -14,12 +14,12 @@
 
 :root {
   color-scheme: dark;
-  --bg: #151716;
-  --surface: #c4b59f;
-  --fg: #d1c5b2;
-  --muted: #6e6054;
-  --accent: #8f3d3e;
-  --accent-fg: #f5ede2;
+  --bg: #14171a;
+  --surface: #d4dce2;
+  --fg: #dfe6ec;
+  --muted: #697580;
+  --accent: #7daea3;
+  --accent-fg: #111619;
 }
 
 * {
@@ -331,4 +331,11 @@ figcaption {
 .subnav a:hover,
 .subnav a.active {
   color: var(--accent);
+}
+
+.countdown {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 15px;
+  margin-top: 10px;
 }
